@@ -305,23 +305,22 @@ export default function AboutSection() {
         >
           {stats.map((stat, index) => {
             const { ref, inView } = useInView({
-              triggerOnce: true, // only trigger once
-              threshold: 0.3, // start when 30% visible
+              triggerOnce: true,
+              threshold: 0.3, 
             });
 
             return (
               <motion.div
                 key={index}
-                ref={ref} // attach observer
+                ref={ref} 
                 initial={{ opacity: 0, scale: 0.7, y: 40 }}
                 animate={isVisible ? { opacity: 1, scale: 1, y: 0 } : {}}
                 transition={{ duration: 0.8, delay: 2.2 + index * 0.2 }}
                 whileHover={{
                   scale: 1.08,
-                  backgroundColor: "rgba(208, 43, 55, 0.05)",
-                  boxShadow: "0 25px 50px rgba(208, 43, 55, 0.15)",
+                 
                 }}
-                className="text-center p-6 rounded-2xl bg-whitebackdrop-blur-sm  transition-all duration-500 group cursor-pointer"
+                className="text-center p-6 rounded-2xl    transition-all duration-500 group cursor-pointer"
               >
                 <motion.i
                   className={`${stat.icon} text-4xl text-[#d02b37] mb-4 block`}
