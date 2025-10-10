@@ -33,45 +33,40 @@ export default function ServicesSection() {
   const services = [
     {
       icon: 'ri-pencil-ruler-2-line',
-      title: 'Office Design & Planning',
-      description: 'Complete workspace design solutions tailored to your business needs and brand identity.',
-      features: ['Space Planning', '3D Visualization', 'Brand Integration', 'Workflow Optimization'],
-      price: 'Starting at $2,500'
+      title: 'Custom Railings',
+      description: 'Beautifully designed railings that add elegance and safety to staircases, balconies, and terraces.',
+      
     },
     {
       icon: 'ri-hammer-line',
-      title: 'Custom Furniture Manufacturing',
-      description: 'Bespoke furniture pieces crafted to your exact specifications using premium materials.',
-      features: ['Custom Dimensions', 'Material Selection', 'Color Matching', 'Quality Guarantee'],
-      price: 'Starting at $1,800'
+      title: 'Gates & Entrances',
+      description: 'Stylish and durable gates crafted to enhance security and create a grand first impression.',
+     
     },
     {
       icon: 'ri-truck-line',
-      title: 'Professional Installation',
-      description: 'Expert installation and setup services ensuring perfect placement and functionality.',
-      features: ['White Glove Service', 'Assembly & Setup', 'Quality Check', 'Cleanup Service'],
-      price: 'Starting at $500'
+      title: 'Fences & Boundaries',
+      description: 'Decorative fencing solutions that combine aesthetics with functionality to define your outdoor spaces.',
+     
     },
     {
       icon: 'ri-tools-line',
-      title: 'Maintenance & Support',
-      description: 'Comprehensive maintenance programs to keep your furniture in pristine condition.',
-      features: ['Regular Inspections', 'Repair Services', 'Warranty Coverage', '24/7 Support'],
-      price: 'Starting at $200/month'
+      title: 'Wall Panels & Partitions',
+      description: 'Artistic metal wall panels that elevate interiors with a touch of sophistication and texture.',
+      
     },
     {
       icon: 'ri-refresh-line',
-      title: 'Workspace Renovation',
-      description: 'Complete office makeovers that transform your existing space into a modern workplace.',
-      features: ['Full Renovation', 'Project Management', 'Minimal Disruption', 'Timeline Guarantee'],
-      price: 'Starting at $15,000'
+      title: 'Custom Metal Furniture ',
+      description: 'Unique, handcrafted metal furniture pieces that bring personalized elegance to any room.',
+     
     },
     {
       icon: 'ri-user-settings-line',
-      title: 'Consultation Services',
-      description: 'Expert advice and guidance to help you make the best decisions for your workspace.',
-      features: ['Needs Assessment', 'Budget Planning', 'ROI Analysis', 'Implementation Strategy'],
-      price: 'Free Initial Consultation'
+      title: 'Artistic Metal Accents',
+      description: 'Decorative details and finishes that transform ordinary metal into lasting works of art.',
+      // features: ['Needs Assessment', 'Budget Planning', 'ROI Analysis', 'Implementation Strategy'],
+      // price: 'Free Initial Consultation'
     }
   ];
 
@@ -147,7 +142,7 @@ export default function ServicesSection() {
                   {service.description}
                 </p>
 
-                {/* Features List */}
+                {/* Features List
                 <div className="space-y-3 mb-6">
                   {service.features.map((feature, featureIndex) => (
                     <motion.div
@@ -161,15 +156,11 @@ export default function ServicesSection() {
                       <div className="w-2 h-2 bg-[#d02b37] rounded-full flex-shrink-0" />
                       <span className="text-sm">{feature}</span>
                     </motion.div>
-                  ))}
-                </div>
+                  ))} */}
+                {/* </div> */}
 
-                {/* Price */}
-                <div className="text-center pt-4 border-t border-[#e5e5e5]">
-                  <span className="text-[#d02b37] font-bold text-lg" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
-                    {service.price}
-                  </span>
-                </div>
+               
+                
               </div>
             </motion.div>
           ))}

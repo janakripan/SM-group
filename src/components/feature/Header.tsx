@@ -28,7 +28,7 @@ export default function Header() {
     { name: 'About', id: 'about', icon: 'ri-information-line' },
     { name: 'Products', id: 'products', icon: 'ri-shopping-bag-line' },
     { name: 'Services', id: 'services', icon: 'ri-service-line' },
-    { name: 'Portfolio', id: 'portfolio', icon: 'ri-gallery-line' },
+    { name: 'gallery', id: 'gallery', icon: 'ri-gallery-line' },
     { name: 'Reviews', id: 'testimonials', icon: 'ri-star-line' },
   ];
 
