@@ -151,10 +151,10 @@ export default function ProductsSection() {
             className="text-2xl md:text-3xl font-bold text-white mb-4 leading-tight"
             style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
           >
-            Premium Office
-            <span className="block bg-gradient-to-r from-[#d02b37] to-[#ff6b7a] bg-clip-text text-transparent">
+            Premium  Collection
+            {/* <span className="block bg-gradient-to-r from-[#d02b37] to-[#ff6b7a] bg-clip-text text-transparent">
               Furniture Collection
-            </span>
+            </span> */}
           </motion.h2>
 
           <motion.p

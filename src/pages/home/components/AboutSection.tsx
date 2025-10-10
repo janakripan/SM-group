@@ -306,19 +306,18 @@ export default function AboutSection() {
           {stats.map((stat, index) => {
             const { ref, inView } = useInView({
               triggerOnce: true,
-              threshold: 0.3, 
+              threshold: 0.3,
             });
 
             return (
               <motion.div
                 key={index}
-                ref={ref} 
+                ref={ref}
                 initial={{ opacity: 0, scale: 0.7, y: 40 }}
                 animate={isVisible ? { opacity: 1, scale: 1, y: 0 } : {}}
                 transition={{ duration: 0.8, delay: 2.2 + index * 0.2 }}
                 whileHover={{
                   scale: 1.08,
-                 
                 }}
                 className="text-center p-6 rounded-2xl    transition-all duration-500 group cursor-pointer"
               >
@@ -333,7 +332,11 @@ export default function AboutSection() {
                   whileHover={{ scale: 1.15 }}
                 >
                   {/* Only render Counter when the card is in view */}
-                  {inView && <Counter target={stat.number} duration={1500} />}
+                  {inView&&<Counter
+                    target={stat.number}
+                    duration={2500}
+                    delay={800 + index * 200} // <-- delay counter start
+                  />}
                 </motion.div>
                 <div
                   className="text-[#1a4670] font-medium uppercase tracking-wider text-xs group-hover:text-[#225a96] transition-colors duration-300"
@@ -344,33 +347,6 @@ export default function AboutSection() {
               </motion.div>
             );
           })}
-        </motion.div>
-
-        {/* CTA Section */}
-        <motion.div
-          initial={{ opacity: 0, y: 50 }}
-          animate={isVisible ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 1, delay: 2.8 }}
-          className="text-center mt-16"
-        >
-          <motion.button
-            whileHover={{
-              scale: 1.08,
-              boxShadow:
-                "0 25px 50px rgba(208, 43, 55, 0.4), 0 0 40px rgba(208, 43, 55, 0.3)",
-            }}
-            whileTap={{ scale: 0.95 }}
-            className="relative overflow-hidden bg-gradient-to-r from-[#d02b37] to-[#ff6b7a] hover:from-[#ff6b7a] hover:to-[#d02b37] text-white px-8 py-4 text-base font-bold rounded-2xl shadow-2xl transition-all duration-700 flex items-center space-x-3 mx-auto whitespace-nowrap"
-            style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
-          >
-            <motion.div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full hover:translate-x-full transition-transform duration-700" />
-            <span className="relative z-10">Discover Our Story</span>
-            <motion.i
-              className="ri-arrow-right-line text-lg relative z-10"
-              animate={{ x: [0, 8, 0] }}
-              transition={{ duration: 2.5, repeat: Infinity }}
-            />
-          </motion.button>
         </motion.div>
       </div>
     </section>
