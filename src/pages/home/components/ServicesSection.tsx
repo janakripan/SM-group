@@ -38,31 +38,31 @@ export default function ServicesSection() {
       
     },
     {
-      icon: 'ri-hammer-line',
+      icon: 'ri-door-open-line',
       title: 'Gates & Entrances',
       description: 'Stylish and durable gates crafted to enhance security and create a grand first impression.',
      
     },
     {
-      icon: 'ri-truck-line',
+      icon: 'ri-split-cells-vertical',
       title: 'Fences & Boundaries',
       description: 'Decorative fencing solutions that combine aesthetics with functionality to define your outdoor spaces.',
      
     },
     {
-      icon: 'ri-tools-line',
+      icon: 'ri-building-line',
       title: 'Wall Panels & Partitions',
       description: 'Artistic metal wall panels that elevate interiors with a touch of sophistication and texture.',
       
     },
     {
-      icon: 'ri-refresh-line',
+      icon: 'ri-tools-line',
       title: 'Custom Metal Furniture ',
       description: 'Unique, handcrafted metal furniture pieces that bring personalized elegance to any room.',
      
     },
     {
-      icon: 'ri-user-settings-line',
+      icon: 'ri-paint-line',
       title: 'Artistic Metal Accents',
       description: 'Decorative details and finishes that transform ordinary metal into lasting works of art.',
       // features: ['Needs Assessment', 'Budget Planning', 'ROI Analysis', 'Implementation Strategy'],

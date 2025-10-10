@@ -27,6 +27,12 @@ export default function ProductsSection() {
     };
   }, []);
 
+  const handleDownload = () => {
+  const link = document.createElement("a");
+  link.href = "/portfolio.pdf"; // Path inside /public
+  link.download = "PrimeEdge-Portfolio.pdf"; // Suggested filename
+  link.click();
+};
   const categories = [
     { id: "all", name: "All Products", icon: "ri-grid-line" },
     { id: "hardware", name: "Hardware", icon: "ri-table-line" },
@@ -277,6 +283,7 @@ export default function ProductsSection() {
           className="text-center mt-12"
         >
           <motion.button
+           onClick={handleDownload}
             whileHover={{
               scale: 1.05,
               boxShadow:
