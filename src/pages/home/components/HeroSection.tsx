@@ -9,7 +9,7 @@ export default function HeroSection() {
 
   useEffect(() => {
     // Generate floating particles
-    const newParticles = Array.from({ length: 40 }, (_, i) => ({
+    const newParticles = Array.from({ length: 40 }, (_,_i) => ({
       x: Math.random() * 100,
       y: Math.random() * 100,
       delay: Math.random() * 3,

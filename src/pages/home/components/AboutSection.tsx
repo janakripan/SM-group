@@ -35,32 +35,32 @@ export default function AboutSection() {
     { number: "98%", label: "Client Satisfaction", icon: "ri-heart-line" },
   ];
 
-  const features = [
-    {
-      icon: "ri-palette-line",
-      title: "Custom Design",
-      description:
-        "Tailored workspace solutions that reflect your brand identity and enhance productivity.",
-    },
-    {
-      icon: "ri-shield-check-line",
-      title: "Premium Quality",
-      description:
-        "Only the finest materials and craftsmanship for furniture that stands the test of time.",
-    },
-    {
-      icon: "ri-customer-service-line",
-      title: "Expert Support",
-      description:
-        "24/7 dedicated support team to ensure your complete satisfaction throughout the process.",
-    },
-    {
-      icon: "ri-truck-line",
-      title: "Fast Delivery",
-      description:
-        "Efficient logistics and installation services to minimize disruption to your business.",
-    },
-  ];
+  // const features = [
+  //   {
+  //     icon: "ri-palette-line",
+  //     title: "Custom Design",
+  //     description:
+  //       "Tailored workspace solutions that reflect your brand identity and enhance productivity.",
+  //   },
+  //   {
+  //     icon: "ri-shield-check-line",
+  //     title: "Premium Quality",
+  //     description:
+  //       "Only the finest materials and craftsmanship for furniture that stands the test of time.",
+  //   },
+  //   {
+  //     icon: "ri-customer-service-line",
+  //     title: "Expert Support",
+  //     description:
+  //       "24/7 dedicated support team to ensure your complete satisfaction throughout the process.",
+  //   },
+  //   {
+  //     icon: "ri-truck-line",
+  //     title: "Fast Delivery",
+  //     description:
+  //       "Efficient logistics and installation services to minimize disruption to your business.",
+  //   },
+  // ];
 
   return (
     <section

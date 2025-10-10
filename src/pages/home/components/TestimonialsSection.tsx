@@ -1,10 +1,9 @@
 
-import { motion, useInView } from 'framer-motion';
-import { useRef, useState, useEffect } from 'react';
+import { motion} from 'framer-motion';
+import {  useState, useEffect } from 'react';
 
 export default function TestimonialsSection() {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: '-100px' });
+
   const [currentTestimonial, setCurrentTestimonial] = useState(0);
 
   const testimonials = [

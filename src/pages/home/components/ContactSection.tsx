@@ -1,10 +1,9 @@
 
-import { motion, useInView } from 'framer-motion';
-import { useRef, useState } from 'react';
+import { motion} from 'framer-motion';
+import {  useState } from 'react';
 
 export default function ContactSection() {
-  const ref = useRef(null);
-  const isInView = useInView(ref, { once: true, margin: '-100px' });
+  
   const [formData, setFormData] = useState({
     name: '',
     email: '',
@@ -18,14 +17,14 @@ export default function ContactSection() {
 
   const submitAddr = "https://readdy.ai/api/form/d3jqdrnb6m158lvbn9kg";
 
-  const services = [
-    'Office Design & Planning',
-    'Custom Furniture Manufacturing',
-    'Professional Installation',
-    'Maintenance & Support',
-    'Workspace Renovation',
-    'Consultation Services',
-  ];
+  // const services = [
+  //   'Office Design & Planning',
+  //   'Custom Furniture Manufacturing',
+  //   'Professional Installation',
+  //   'Maintenance & Support',
+  //   'Workspace Renovation',
+  //   'Consultation Services',
+  // ];
 
   const contactInfo = [
     {
