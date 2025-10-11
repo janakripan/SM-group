@@ -172,7 +172,7 @@ export default function ServicesSection() {
               <span className="relative z-10">Get Free Consultation</span>
             </motion.button>
 
-            <motion.button
+            {/* <motion.button
               whileHover={{ 
                 scale: 1.05,
                 backgroundColor: "rgba(34, 90, 150, 0.1)"
@@ -189,7 +189,7 @@ export default function ServicesSection() {
             >
               <i className="ri-gallery-line" />
               <span>View Our Work</span>
-            </motion.button>
+            </motion.button> */}
           </div>
         </motion.div>
       </div>
