@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import logoImage from '../../../public/assets/logo.png'
 
 const logoUrl = "/public/favicon.png";
 
@@ -282,7 +283,7 @@ const SplashScreen: React.FC<SplashScreenProps> = ({ onFinish }) => {
 
                   {/* Logo image */}
                   <motion.img
-                    src={logoUrl}
+                    src={logoImage}
                     alt="Prime Edge"
                     className="relative w-32 h-32 object-contain z-10"
                     variants={logoVariants}
