@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import logoImage from '../../../public/assets/logo.png'
 
-const logoUrl = "/public/favicon.png";
+
 
 // ✅ Define props interface
 interface SplashScreenProps {

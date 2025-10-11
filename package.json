@@ -3,14 +3,15 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
- "scripts": {
-  "dev": "vite",
-  "prebuild": "node -e \"try { require('fs').chmodSync('node_modules/.bin/vite', 0o755) } catch(e) { console.log('Skipping chmod fix:', e.message) }\"",
-  "build": "npm run prebuild && vite build",
-  "lint": "eslint .",
-  "preview": "vite preview"
-},
+  "scripts": {
+    "dev": "vite",
+    "prebuild": "node -e \"try { require('fs').chmodSync('node_modules/.bin/vite', 0o755) } catch(e) { console.log('Skipping chmod fix:', e.message) }\"",
+    "build": "npm run prebuild && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
   "dependencies": {
+    "@fontsource/orbitron": "^5.2.8",
     "framer-motion": "^11.15.0",
     "i18next": "^24.0.5",
     "i18next-browser-languagedetector": "^8.2.0",

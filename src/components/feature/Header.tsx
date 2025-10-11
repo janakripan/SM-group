@@ -29,7 +29,7 @@ export default function Header() {
     { name: 'Products', id: 'products', icon: 'ri-shopping-bag-line' },
     { name: 'Services', id: 'services', icon: 'ri-service-line' },
     { name: 'gallery', id: 'gallery', icon: 'ri-gallery-line' },
-    { name: 'Reviews', id: 'testimonials', icon: 'ri-star-line' },
+    
   ];
 
   return (
@@ -50,17 +50,17 @@ export default function Header() {
             <motion.div
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.98 }}
-              className="flex items-center space-x-3 cursor-pointer group"
+              className="flex items-center space-x-2 cursor-pointer group"
               onClick={() => scrollToSection('hero')}
             >
               <motion.div
-                className="rounded-2xl backdrop-blur-md bg-white/30 border border-white/40 shadow-lg hover:bg-white/40 hover:border-white/50 transition-all duration-500"
+                className="rounded-2xl backdrop-blur-md bg-white border border-white/40 shadow-lg hover:bg-white/40 hover:border-white/50 transition-all duration-500"
                 whileHover={{ 
                   boxShadow: "0 10px 25px rgba(255, 255, 255, 0.1), 0 0 20px rgba(255, 255, 255, 0.05)",
                 }}
               >
                 <motion.img
-                  src="https://static.readdy.ai/image/0fb2ebc2a784c483d38d2e790da15b4e/7d0800ddf0a53dc8c09418d60a71af4e.png"
+                  src="/assets/logo.png"
                   alt="Prime Edge Logo"
                   className={`transition-all duration-500 object-cover ${isScrolled ? 'h-12' : 'h-14'} group-hover:brightness-125 filter drop-shadow-lg`}
                   whileHover={{ rotate: [0, -5, 5, 0] }}
@@ -68,14 +68,13 @@ export default function Header() {
                 />
               </motion.div>
               <div className="text-white">
-                <div className="font-bold transition-all duration-500 text-xl bg-gradient-to-r from-white via-[#f5f5f5] to-[#e5e5e5] bg-clip-text text-transparent whitespace-nowrap" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
-                  
+                <div className="font-bold transition-all duration-500 text-xl bg-gradient-to-r from-white font-orbitron via-[#f5f5f5] to-[#e5e5e5] bg-clip-text text-transparent whitespace-nowrap" >
+                  PRIME EDGE
                 </div>
                 <motion.div 
-                  className="text-xs text-[#d02b37] -mt-0.5 font-medium tracking-wide"
-                  style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
+                  className="text-[10px] text-gray-400 -mt-0.5 font-medium tracking-tighter font-orbitron"
                 >
-                  
+                LINKING KNOWLEDGE <br /> TO PERFORMANCE
                 </motion.div>
               </div>
             </motion.div>
