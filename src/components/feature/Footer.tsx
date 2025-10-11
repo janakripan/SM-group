@@ -1,13 +1,12 @@
-
-import { motion } from 'framer-motion';
-import { useState, useEffect } from 'react';
+import { motion } from "framer-motion";
+import { useState, useEffect } from "react";
 
 export default function Footer() {
   const [isVisible, setIsVisible] = useState(false);
 
   useEffect(() => {
     // Guard against environments where IntersectionObserver is not available
-    if (typeof IntersectionObserver === 'undefined') return;
+    if (typeof IntersectionObserver === "undefined") return;
 
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -18,7 +17,7 @@ export default function Footer() {
       { threshold: 0.2 }
     );
 
-    const element = document.querySelector('footer');
+    const element = document.querySelector("footer");
     if (element) {
       observer.observe(element);
     }
@@ -33,42 +32,41 @@ export default function Footer() {
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+      element.scrollIntoView({ behavior: "smooth" });
     }
   };
 
   const quickLinks = [
-    { name: 'Home', id: 'hero' },
-    { name: 'About', id: 'about' },
-    { name: 'Products', id: 'products' },
-    { name: 'Services', id: 'services' },
-    { name: 'Portfolio', id: 'portfolio' },
-    { name: 'Contact', id: 'contact' }
+    { name: "Home", id: "hero" },
+    { name: "About", id: "about" },
+    { name: "Products", id: "products" },
+    { name: "Services", id: "services" },
+    { name: "Gallery", id: "gallery" },
+    { name: "Contact", id: "contact" },
   ];
 
   const productCategories = [
-    'Executive Desks',
-    'Office Chairs',
-    'Conference Tables',
-    'Storage Solutions',
-    'Reception Furniture',
-    'Workspace Accessories'
+    "Hardware",
+    "Furniture",
+    "Doors",
+    "Handrails",
+    "Others",
   ];
 
   const services = [
-    'Custom Design',
-    'Space Planning',
-    'Installation',
-    'Maintenance',
-    'Consultation',
-    'Project Management'
+    "Custom Railing",
+    "Gates & Entrance",
+    "Fences & Boundaries",
+    "Wall Panels & Partitions",
+    "Custom Metal Furnitures",
+    "Artistic Metal Accents",
   ];
 
   const socialLinks = [
-    { icon: 'ri-facebook-fill', name: 'Facebook', url: '#' },
-    { icon: 'ri-twitter-fill', name: 'Twitter', url: '#' },
-    { icon: 'ri-linkedin-fill', name: 'LinkedIn', url: '#' },
-    { icon: 'ri-instagram-fill', name: 'Instagram', url: '#' }
+    { icon: "ri-facebook-fill", name: "Facebook", url: "#" },
+    { icon: "ri-twitter-fill", name: "Twitter", url: "#" },
+    { icon: "ri-linkedin-fill", name: "LinkedIn", url: "#" },
+    { icon: "ri-instagram-fill", name: "Instagram", url: "#" },
   ];
 
   return (
@@ -87,7 +85,7 @@ export default function Footer() {
               linear-gradient(rgba(245,245,245,0.1) 1px, transparent 1px),
               linear-gradient(90deg, rgba(245,245,245,0.1) 1px, transparent 1px)
             `,
-            backgroundSize: '60px 60px',
+            backgroundSize: "60px 60px",
           }}
         />
       </div>
@@ -106,7 +104,7 @@ export default function Footer() {
               <motion.div
                 whileHover={{ scale: 1.05 }}
                 className="flex items-center space-x-4 mb-8 cursor-pointer group"
-                onClick={() => scrollToSection('hero')}
+                onClick={() => scrollToSection("hero")}
               >
                 <motion.img
                   src="https://static.readdy.ai/image/0fb2ebc2a784c483d38d2e790da15b4e/7d0800ddf0a53dc8c09418d60a71af4e.png"
@@ -116,10 +114,20 @@ export default function Footer() {
                   transition={{ duration: 0.6 }}
                 />
                 <div className="text-white">
-                  <div className="text-2xl font-bold bg-gradient-to-r from-white via-[#f5f5f5] to-[#e5e5e5] bg-clip-text text-transparent" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
+                  <div
+                    className="text-2xl font-bold bg-gradient-to-r from-white via-[#f5f5f5] to-[#e5e5e5] bg-clip-text text-transparent"
+                    style={{
+                      fontFamily: "system-ui, -apple-system, sans-serif",
+                    }}
+                  >
                     PRIME EDGE
                   </div>
-                  <div className="text-xs text-[#d02b37] -mt-1 font-medium tracking-wider" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
+                  <div
+                    className="text-xs text-[#d02b37] -mt-1 font-medium tracking-wider"
+                    style={{
+                      fontFamily: "system-ui, -apple-system, sans-serif",
+                    }}
+                  >
                     Office Solutions
                   </div>
                 </div>
@@ -130,9 +138,10 @@ export default function Footer() {
                 animate={isVisible ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.8, delay: 0.4 }}
                 className="text-[#f5f5f5] leading-relaxed mb-8 text-lg"
-                style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
+                style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
               >
-                Transforming workspaces with premium office furniture and innovative design solutions for over 15 years.
+                Transforming workspaces with premium office furniture and
+                innovative design solutions for over 15 years.
               </motion.p>
 
               {/* Contact Info */}
@@ -150,7 +159,13 @@ export default function Footer() {
                     className="ri-phone-line text-xl text-[#d02b37] group-hover:scale-125 transition-transform duration-300"
                     whileHover={{ rotate: 15 }}
                   />
-                  <span style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>+1 (555) 123-4567</span>
+                  <span
+                    style={{
+                      fontFamily: "system-ui, -apple-system, sans-serif",
+                    }}
+                  >
+                    +966573226887
+                  </span>
                 </motion.div>
 
                 <motion.div
@@ -161,7 +176,13 @@ export default function Footer() {
                     className="ri-mail-line text-xl text-[#d02b37] group-hover:scale-125 transition-transform duration-300"
                     whileHover={{ rotate: 15 }}
                   />
-                  <span style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>info@primeedge.com</span>
+                  <span
+                    style={{
+                      fontFamily: "system-ui, -apple-system, sans-serif",
+                    }}
+                  >
+                    Premium.glory.info@gmail.com
+                  </span>
                 </motion.div>
 
                 <motion.div
@@ -172,9 +193,12 @@ export default function Footer() {
                     className="ri-map-pin-line text-xl text-[#d02b37] mt-1 group-hover:scale-125 transition-transform duration-300"
                     whileHover={{ rotate: 15 }}
                   />
-                  <span style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
-                    123 Business District<br />
-                    New York, NY 10001
+                  <span
+                    style={{
+                      fontFamily: "system-ui, -apple-system, sans-serif",
+                    }}
+                  >
+                    Ahmad Al Mujahid, <br /> Ar Rawdah Dist, <br /> Jeddah 23433
                   </span>
                 </motion.div>
               </motion.div>
@@ -188,7 +212,7 @@ export default function Footer() {
             >
               <motion.h3
                 className="text-2xl font-bold text-white mb-8"
-                style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
+                style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
               >
                 Quick Links
               </motion.h3>
@@ -204,7 +228,9 @@ export default function Footer() {
                       onClick={() => scrollToSection(link.id)}
                       className="text-[#f5f5f5] hover:text-[#d02b37] transition-colors duration-300 flex items-center space-x-3 group"
                       whileHover={{ x: 8 }}
-                      style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
+                      style={{
+                        fontFamily: "system-ui, -apple-system, sans-serif",
+                      }}
                     >
                       <motion.i
                         className="ri-arrow-right-s-line text-lg group-hover:text-[#d02b37] transition-colors duration-300"
@@ -226,7 +252,7 @@ export default function Footer() {
             >
               <motion.h3
                 className="text-2xl font-bold text-white mb-8"
-                style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
+                style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
               >
                 Products
               </motion.h3>
@@ -239,10 +265,12 @@ export default function Footer() {
                     transition={{ duration: 0.6, delay: 0.8 + index * 0.1 }}
                   >
                     <motion.button
-                      onClick={() => scrollToSection('products')}
+                      onClick={() => scrollToSection("products")}
                       className="text-[#f5f5f5] hover:text-[#d02b37] transition-colors duration-300 flex items-center space-x-3 group"
                       whileHover={{ x: 8 }}
-                      style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
+                      style={{
+                        fontFamily: "system-ui, -apple-system, sans-serif",
+                      }}
                     >
                       <motion.i
                         className="ri-arrow-right-s-line text-lg group-hover:text-[#d02b37] transition-colors duration-300"
@@ -264,7 +292,7 @@ export default function Footer() {
             >
               <motion.h3
                 className="text-2xl font-bold text-white mb-8"
-                style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
+                style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
               >
                 Services
               </motion.h3>
@@ -277,10 +305,12 @@ export default function Footer() {
                     transition={{ duration: 0.6, delay: 1 + index * 0.1 }}
                   >
                     <motion.button
-                      onClick={() => scrollToSection('services')}
+                      onClick={() => scrollToSection("services")}
                       className="text-[#f5f5f5] hover:text-[#d02b37] transition-colors duration-300 flex items-center space-x-3 group"
                       whileHover={{ x: 8 }}
-                      style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
+                      style={{
+                        fontFamily: "system-ui, -apple-system, sans-serif",
+                      }}
                     >
                       <motion.i
                         className="ri-arrow-right-s-line text-lg group-hover:text-[#d02b37] transition-colors duration-300"
@@ -299,7 +329,10 @@ export default function Footer() {
                 animate={isVisible ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.8, delay: 1.6 }}
               >
-                <h4 className="text-lg font-bold text-white mb-6" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
+                <h4
+                  className="text-lg font-bold text-white mb-6"
+                  style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
+                >
                   Follow Us
                 </h4>
                 <div className="flex space-x-4">
@@ -333,7 +366,7 @@ export default function Footer() {
         </div>
 
         {/* Newsletter Section */}
-        <motion.div
+        {/* <motion.div
           initial={{ opacity: 0, y: 40 }}
           animate={isVisible ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 1, delay: 1.2 }}
@@ -383,7 +416,7 @@ export default function Footer() {
               </motion.div>
             </div>
           </div>
-        </motion.div>
+        </motion.div> */}
 
         {/* Bottom Footer */}
         <motion.div
@@ -396,23 +429,23 @@ export default function Footer() {
             <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
               <motion.p
                 className="text-[#f5f5f5] text-center md:text-left"
-                style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
+                style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
               >
-                © 2024 Prime Edge Office Solutions. All rights reserved.
+                © 2025 Prime Edge Office Solutions. All rights reserved.
               </motion.p>
 
               <div className="flex items-center space-x-8">
                 <motion.button
                   className="text-[#f5f5f5] hover:text-[#d02b37] transition-colors duration-300"
                   whileHover={{ scale: 1.05 }}
-                  style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
+                  style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
                 >
                   Privacy Policy
                 </motion.button>
                 <motion.button
                   className="text-[#f5f5f5] hover:text-[#d02b37] transition-colors duration-300"
                   whileHover={{ scale: 1.05 }}
-                  style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
+                  style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
                 >
                   Terms of Service
                 </motion.button>
@@ -422,9 +455,9 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   className="text-[#f5f5f5] hover:text-[#d02b37] transition-colors duration-300"
                   whileHover={{ scale: 1.05 }}
-                  style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
+                  style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
                 >
-                  Powered by Readdy
+                  Powered by
                 </motion.a>
               </div>
             </div>

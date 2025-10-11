@@ -1,6 +1,7 @@
 
 import { motion } from 'framer-motion';
 import { useState, useEffect } from 'react';
+import ServiceCard from './ServiceCard';
 
 export default function ServicesSection() {
   const [isVisible, setIsVisible] = useState(false);
@@ -115,53 +116,11 @@ export default function ServicesSection() {
               initial={{ opacity: 0, y: 40 }}
               animate={isVisible ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.8, delay: index * 0.1 }}
-              whileHover={{ 
-                y: -8,
-                boxShadow: "0 20px 40px rgba(34, 90, 150, 0.15)"
-              }}
-              className="group bg-white/80 backdrop-blur-sm border border-[#e5e5e5] hover:border-[#225a96]/30 rounded-2xl p-8 transition-all duration-500 relative overflow-hidden hover:bg-white/90"
-            >
-              {/* Hover Background Effect */}
-              <div className="absolute inset-0 bg-gradient-to-br from-[#225a96]/5 via-transparent to-[#d02b37]/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
               
-              {/* Icon */}
-              <motion.div
-                className="relative w-16 h-16 bg-[#d02b37] rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300"
-                whileHover={{ rotate: 360 }}
-                transition={{ duration: 0.6 }}
-              >
-                <i className={`${service.icon} text-white text-2xl`} />
-              </motion.div>
-
-              {/* Content */}
-              <div className="relative">
-                <h3 className="text-xl font-bold text-[#225a96] mb-4 group-hover:text-[#d02b37] transition-colors duration-300" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
-                  {service.title}
-                </h3>
-                <p className="text-[#1a4670] mb-6 leading-relaxed" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
-                  {service.description}
-                </p>
-
-                {/* Features List
-                <div className="space-y-3 mb-6">
-                  {service.features.map((feature, featureIndex) => (
-                    <motion.div
-                      key={feature}
-                      initial={{ opacity: 0, x: -20 }}
-                      animate={isVisible ? { opacity: 1, x: 0 } : {}}
-                      transition={{ duration: 0.6, delay: (index * 0.1) + (featureIndex * 0.05) }}
-                      className="flex items-center gap-3 text-[#1a4670] hover:text-[#225a96] transition-colors duration-300"
-                      style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
-                    >
-                      <div className="w-2 h-2 bg-[#d02b37] rounded-full flex-shrink-0" />
-                      <span className="text-sm">{feature}</span>
-                    </motion.div>
-                  ))} */}
-                {/* </div> */}
-
-               
-                
-              </div>
+              className="group bg-transparent  rounded-2xl p-8  overflow-hidden "
+            >
+             
+              <ServiceCard item={service} />
             </motion.div>
           ))}
         </div>

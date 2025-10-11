@@ -12,7 +12,7 @@ export default function PortfolioSection() {
       description:
         "A dynamic workspace designed for a fast-growing tech company, featuring collaborative zones and cutting-edge technology integration.",
       image:
-        "https://readdy.ai/api/search-image?query=modern%20executive%20office%20suite%20with%20premium%20furniture%2C%20glass%20conference%20table%2C%20ergonomic%20chairs%2C%20floor-to-ceiling%20windows%2C%20contemporary%20design%2C%20professional%20lighting%2C%20clean%20minimalist%20aesthetic%2C%20corporate%20environment&width=800&height=500&seq=portfolio1&orientation=landscape",
+        "/assets/Gallery/gal1.jpeg",
       stats: { area: "15,000 sq ft", employees: "200+", year: "2023" },
     },
     {
@@ -22,7 +22,7 @@ export default function PortfolioSection() {
       description:
         "Luxury executive offices that embody prestige and sophistication, designed for C-level leadership and high-stakes decision making.",
       image:
-        "https://readdy.ai/api/search-image?query=modern%20tech%20startup%20office%20with%20open%20plan%20design%2C%20collaborative%20workspaces%2C%20standing%20desks%2C%20colorful%20furniture%2C%20creative%20environment%2C%20natural%20lighting%2C%20innovative%20layout%2C%20young%20professional%20atmosphere&width=800&height=500&seq=portfolio2&orientation=landscape",
+        "/assets/Gallery/gal2.jpeg",
       stats: { area: "25,000 sq ft", employees: "500+", year: "2023" },
     },
     {
@@ -32,7 +32,7 @@ export default function PortfolioSection() {
       description:
         "An inspiring creative environment that fosters innovation and collaboration, featuring flexible workspaces and artistic elements.",
       image:
-        "https://readdy.ai/api/search-image?query=elegant%20law%20firm%20office%20with%20traditional%20furniture%2C%20leather%20chairs%2C%20wooden%20desks%2C%20professional%20atmosphere%2C%20sophisticated%20design%2C%20classic%20meets%20modern%2C%20prestigious%20environment%2C%20warm%20lighting&width=800&height=500&seq=portfolio3&orientation=landscape",
+        "/assets/Gallery/gal3.jpeg",
       stats: { area: "8,000 sq ft", employees: "75+", year: "2024" },
     },
     {
@@ -42,9 +42,40 @@ export default function PortfolioSection() {
       description:
         "Professional workspace combining security, efficiency, and elegance for a leading financial institution's regional headquarters.",
       image:
-        "https://readdy.ai/api/search-image?query=creative%20agency%20office%20with%20vibrant%20colors%2C%20flexible%20furniture%2C%20collaborative%20zones%2C%20artistic%20elements%2C%20inspiring%20workspace%2C%20modern%20design%2C%20creative%20atmosphere%2C%20dynamic%20layout%2C%20bright%20lighting&width=800&height=500&seq=portfolio4&orientation=landscape",
+        "/assets/Gallery/gal4.jpeg",
       stats: { area: "12,000 sq ft", employees: "300+", year: "2024" },
     },
+    {
+      id: 5,
+      title: "Financial Services Center",
+      category: "Corporate Excellence",
+      description:
+        "Professional workspace combining security, efficiency, and elegance for a leading financial institution's regional headquarters.",
+      image:
+        "/assets/Gallery/gal5.jpeg",
+      stats: { area: "12,000 sq ft", employees: "300+", year: "2024" },
+    },
+    {
+      id: 6,
+      title: "Financial Services Center",
+      category: "Corporate Excellence",
+      description:
+        "Professional workspace combining security, efficiency, and elegance for a leading financial institution's regional headquarters.",
+      image:
+        "/assets/Gallery/gal8.jpeg",
+      stats: { area: "12,000 sq ft", employees: "300+", year: "2024" },
+    },
+    {
+      id: 7,
+      title: "Financial Services Center",
+      category: "Corporate Excellence",
+      description:
+        "Professional workspace combining security, efficiency, and elegance for a leading financial institution's regional headquarters.",
+      image:
+        "/assets/Gallery/gal9.jpeg",
+      stats: { area: "12,000 sq ft", employees: "300+", year: "2024" },
+    },
+   
   ];
 
   useEffect(() => {
@@ -147,7 +178,7 @@ export default function PortfolioSection() {
                 </div>
 
                 {/* Content */}
-                <div className="relative h-full flex items-center">
+                {/* <div className="relative h-full flex items-center">
                   <div className="max-w-xl px-6 md:px-12">
                     <motion.div
                       initial={{ opacity: 0, y: 30 }}
@@ -177,10 +208,10 @@ export default function PortfolioSection() {
                       className="text-sm text-gray-300 mb-6 leading-relaxed"
                     >
                       {portfolioItems[currentSlide].description}
-                    </motion.p>
+                    </motion.p> */}
 
                     {/* Project Stats */}
-                    <motion.div
+                    {/* <motion.div
                       initial={{ opacity: 0, y: 30 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.6, delay: 0.5 }}
@@ -215,7 +246,7 @@ export default function PortfolioSection() {
                       <i className="ri-arrow-right-line"></i>
                     </motion.button>
                   </div>
-                </div>
+                </div> */}
               </motion.div>
             </AnimatePresence>
           </div>

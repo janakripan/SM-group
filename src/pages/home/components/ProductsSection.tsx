@@ -28,11 +28,11 @@ export default function ProductsSection() {
   }, []);
 
   const handleDownload = () => {
-  const link = document.createElement("a");
-  link.href = "/portfolio.pdf"; // Path inside /public
-  link.download = "PrimeEdge-Portfolio.pdf"; // Suggested filename
-  link.click();
-};
+    const link = document.createElement("a");
+    link.href = "/portfolio.pdf";
+    link.download = "PrimeEdge-Portfolio.pdf";
+    link.click();
+  };
   const categories = [
     { id: "all", name: "All Products", icon: "ri-grid-line" },
     { id: "hardware", name: "Hardware", icon: "ri-table-line" },
@@ -47,54 +47,96 @@ export default function ProductsSection() {
       id: 1,
       name: "Executive Pro Desk",
       category: "furniture",
-      
-      image:
-        "https://readdy.ai/api/search-image?query=Premium%20executive%20office%20desk%20with%20modern%20design%2C%20dark%20wood%20finish%2C%20metal%20accents%2C%20clean%20lines%2C%20professional%20workspace%20furniture%2C%20luxury%20office%20environment%2C%20sophisticated%20business%20desk%2C%20contemporary%20style%2C%20high-end%20materials%2C%20elegant%20craftsmanship&width=300&height=200&seq=desk-1&orientation=landscape",
-   
-      badge: "Best Seller",
+
+      image: "furniture/executiveDesk.png",
     },
     {
       id: 2,
-      name: "Ergonomic Elite Chair",
+      name: "Chairs & Sofas",
       category: "furniture",
-     
-      image:
-        "https://readdy.ai/api/search-image?query=Luxury%20ergonomic%20office%20chair%20with%20leather%20upholstery%2C%20adjustable%20features%2C%20modern%20design%2C%20professional%20seating%2C%20executive%20chair%2C%20comfortable%20workspace%20furniture%2C%20premium%20materials%2C%20sophisticated%20business%20chair%2C%20contemporary%20office%20seating&width=300&height=200&seq=chair-1&orientation=landscape",
-      badge: "Ergonomic",
+
+      image: "furniture/chairs-sofas.png",
     },
     {
       id: 3,
-      name: "Conference Table Elite",
+      name: "Work Station",
       category: "furniture",
-      
-      image:
-        "https://readdy.ai/api/search-image?query=Modern%20conference%20table%20with%20sleek%20design%2C%20professional%20meeting%20room%20furniture%2C%20contemporary%20boardroom%20table%2C%20business%20meeting%20setup%2C%20elegant%20office%20furniture%2C%20sophisticated%20workspace%2C%20premium%20materials%2C%20clean%20minimalist%20design&width=300&height=200&seq=conference-1&orientation=landscape",
-      badge: "Premium",
+
+      image: "furniture/work-station.png",
     },
     {
       id: 4,
-      name: "Storage Cabinet Pro",
+      name: "Storage Cabinet & Shelfs",
       category: "furniture",
-      
-      image:
-        "https://readdy.ai/api/search-image?query=Modern%20office%20storage%20cabinet%20with%20clean%20design%2C%20professional%20filing%20system%2C%20contemporary%20workspace%20furniture%2C%20organized%20office%20storage%2C%20premium%20materials%2C%20sophisticated%20business%20furniture%2C%20elegant%20storage%20solution&width=300&height=200&seq=storage-1&orientation=landscape",
-      badge: "Secure",
+
+      image: "furniture/shelfs.png",
     },
     {
       id: 5,
-      name: "Designer Workstation",
-      category: "furniture",
-      image:
-        "https://readdy.ai/api/search-image?query=Contemporary%20office%20workstation%20with%20modern%20design%2C%20professional%20workspace%20setup%2C%20clean%20desk%20organization%2C%20premium%20office%20furniture%2C%20sophisticated%20business%20environment%2C%20elegant%20workspace%20design%2C%20high-end%20materials&width=300&height=200&seq=workstation-1&orientation=landscape",
-      badge: "Modular",
+      name: "Steel Doors",
+      category: "doors",
+      image: "Doors/steel-ddor.png",
     },
     {
       id: 6,
-      name: "Comfort Plus Chair",
-      category: "furniture",
-      image:
-        "https://readdy.ai/api/search-image?query=Comfortable%20office%20chair%20with%20modern%20design%2C%20professional%20seating%20solution%2C%20ergonomic%20features%2C%20contemporary%20workspace%20furniture%2C%20business%20chair%2C%20premium%20upholstery%2C%20sophisticated%20office%20seating%2C%20elegant%20design&width=300&height=200&seq=chair-2&orientation=landscape",
+      name: "Wooden Doors",
+      category: "doors",
+      image: "Doors/wooden-doors.png",
+    },
+    {
+      id: 7,
+      name: "WPC Doors",
+      category: "doors",
+      image: "Doors/wpc.png",
       badge: "Comfort",
+    },
+    {
+      id: 8,
+      name: "Glass Handrails",
+      category: "handrail",
+      image: "Handrail/glass-handrail.png",
+    },
+    {
+      id: 9,
+      name: "stainless Steel Handrails",
+      category: "handrail",
+      image: "Handrail/stainles-steel-handrai.png",
+      
+    },
+    {
+      id: 10,
+      name: "Bollards",
+      category: "others",
+      image: "others/bollards.png",
+      
+    },
+    {
+      id: 11,
+      name: "Gates",
+      category: "others",
+      image: "others/gates.png",
+      
+    },
+    {
+      id: 12,
+      name: "Hinges,Sliders & Essentials",
+      category: "hardware",
+      image: "hardware/doorHardwares.png",
+      
+    },
+     {
+      id: 13,
+      name: "Door Handles",
+      category: "hardware",
+      image: "hardware/doorHandles.png",
+      
+    },
+     {
+      id: 14,
+      name: "Staircase",
+      category: "others",
+      image: "others/staircase.png",
+      
     },
   ];
 
@@ -157,7 +199,7 @@ export default function ProductsSection() {
             className="text-2xl md:text-3xl font-bold text-white mb-4 leading-tight"
             style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
           >
-            Premium  Collection
+            Premium Collections
             {/* <span className="block bg-gradient-to-r from-[#d02b37] to-[#ff6b7a] bg-clip-text text-transparent">
               Furniture Collection
             </span> */}
@@ -223,8 +265,8 @@ export default function ProductsSection() {
           {filteredProducts.map((product, index) => (
             <motion.div
               key={product.id}
-              initial={{ opacity: 0, y: 60  }}
-              animate={isVisible ? { opacity: 1, y: 0} : {}}
+              initial={{ opacity: 0, y: 60 }}
+              animate={isVisible ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.8, delay: 1 + index * 0.2 }}
               // whileHover={{
               //   y: -8,
@@ -235,24 +277,14 @@ export default function ProductsSection() {
               className="group relative  bg-gradient-to-br from-white/10 to-white/5 backdrop-blur-sm rounded-xl overflow-hidden border border-white/20 hover:border-[#d02b37]/40 transition-all duration-700 cursor-pointer"
               data-product-shop
             >
-               <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-gradient-to-t from-[#d02b37]/20 via-[#d02b37]/10 to-transparent mix-blend-multiply pointer-events-none rounded-lg"></div>
-              {/* Badge */}
-              <motion.div
-                initial={{ opacity: 0, scale: 0.7 }}
-                animate={isVisible ? { opacity: 1, scale: 1 } : {}}
-                transition={{ duration: 0.6, delay: 1.6 + index * 0.2 }}
-                className="absolute top-3 left-3 z-20 bg-gradient-to-r from-[#d02b37] to-[#ff6b7a] text-white px-2 py-1 rounded-full text-xs font-bold shadow-lg"
-                style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
-              >
-                {product.badge}
-              </motion.div>
+              <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-gradient-to-t from-[#d02b37]/20 via-[#d02b37]/10 to-transparent mix-blend-multiply pointer-events-none rounded-lg"></div>
 
               {/* Image */}
-              <div className="relative overflow-hidden h-32">
+              <div className="relative overflow-hidden h-60">
                 <motion.img
-                  src={product.image}
+                  src={`/assets/products/${product.image}`}
                   alt={product.name}
-                  className="w-full h-full object-cover object-top transition-transform duration-700 group-hover:scale-110"
+                  className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-110"
                   whileHover={{ scale: 1.1 }}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#d02b37]/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
@@ -266,10 +298,6 @@ export default function ProductsSection() {
                 >
                   {product.name}
                 </motion.h3>
-
-                
-               
-                
               </div>
             </motion.div>
           ))}
@@ -283,7 +311,7 @@ export default function ProductsSection() {
           className="text-center mt-12"
         >
           <motion.button
-           onClick={handleDownload}
+            onClick={handleDownload}
             whileHover={{
               scale: 1.05,
               boxShadow:

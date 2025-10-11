@@ -17,40 +17,33 @@ export default function ContactSection() {
 
   const submitAddr = "https://readdy.ai/api/form/d3jqdrnb6m158lvbn9kg";
 
-  // const services = [
-  //   'Office Design & Planning',
-  //   'Custom Furniture Manufacturing',
-  //   'Professional Installation',
-  //   'Maintenance & Support',
-  //   'Workspace Renovation',
-  //   'Consultation Services',
-  // ];
+ 
 
   const contactInfo = [
     {
       icon: 'ri-phone-line',
       title: 'Call Us',
-      details: ['+1 (555) 123-4567', '+1 (555) 987-6543'],
+      details: ['+966573226887'],
       color: 'text-[#d02b37]',
     },
     {
       icon: 'ri-mail-line',
       title: 'Email Us',
-      details: ['hello@primeedge.com', 'support@primeedge.com'],
+      details: [' Premium.glory.info@gmail.com'],
       color: 'text-[#225a96]',
     },
     {
       icon: 'ri-map-pin-line',
       title: 'Visit Us',
-      details: ['123 Business District', 'New York, NY 10001'],
+      details: ['Address: Ahmad Al Mujahid', 'Ar Rawdah Dist',' Jeddah 23433'],
       color: 'text-[#1a4670]',
     },
-    {
-      icon: 'ri-time-line',
-      title: 'Business Hours',
-      details: ['Mon - Fri: 9:00 AM - 6:00 PM', 'Sat: 10:00 AM - 4:00 PM'],
-      color: 'text-[#1a4670]',
-    },
+    // {
+    //   icon: 'ri-time-line',
+    //   title: 'Business Hours',
+    //   details: ['Mon - Fri: 9:00 AM - 6:00 PM', 'Sat: 10:00 AM - 4:00 PM'],
+    //   color: 'text-[#1a4670]',
+    // },
   ];
 
   const handleInputChange = (
@@ -116,12 +109,14 @@ export default function ContactSection() {
           initial={{ opacity: 0, y: 60 }}
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.2 }}
+          viewport={{once:true}}
           className="text-center mb-16"
         >
           <motion.div
             initial={{ opacity: 0, scale: 0.8 }}
             whileInView={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, delay: 0.3 }}
+            viewport={{once:true}}
             className="inline-flex items-center px-6 py-3 bg-gradient-to-r from-[#225a96]/10 to-[#d02b37]/10 rounded-full mb-6 backdrop-blur-sm border border-[#225a96]/20"
           >
             <i className="ri-mail-send-line text-lg text-[#d02b37] mr-2" />
@@ -134,6 +129,7 @@ export default function ContactSection() {
             initial={{ opacity: 0, y: 40 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.4 }}
+            viewport={{once:true}}
             className="text-3xl md:text-5xl font-bold text-[#225a96] mb-6 leading-tight"
             style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
           >
@@ -147,6 +143,7 @@ export default function ContactSection() {
             initial={{ opacity: 0, y: 30 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.6 }}
+            viewport={{once:true}}
             className="text-base md:text-lg text-[#1a4670] max-w-3xl mx-auto leading-relaxed"
             style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
           >
@@ -161,6 +158,7 @@ export default function ContactSection() {
             initial={{ opacity: 0, x: -60 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 1, delay: 0.8 }}
+            viewport={{once:true}}
             className="bg-white/80 backdrop-blur-sm border border-[#e5e5e5] hover:border-[#225a96]/30 rounded-2xl p-8 transition-all duration-500"
           >
             <h3 className="text-xl md:text-2xl font-bold text-[#225a96] mb-6" style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}>
@@ -252,22 +250,22 @@ export default function ContactSection() {
                   >
                     <option value="">Select a service</option>
                     <option value="Office Design & Planning">
-                      Office Design & Planning
+                     Custom Railings
                     </option>
                     <option value="Custom Furniture Manufacturing">
-                      Custom Furniture Manufacturing
+                      Gates & Entrances
                     </option>
                     <option value="Professional Installation">
-                      Professional Installation
+                     Fences & Boundaries
                     </option>
                     <option value="Maintenance & Support">
-                      Maintenance & Support
+                      Wall Panels & Partitions
                     </option>
                     <option value="Workspace Renovation">
-                      Workspace Renovation
+                     Custom Metal Furniture
                     </option>
                     <option value="Consultation Services">
-                      Consultation Services
+                      Artistic Metal Accents
                     </option>
                   </select>
                   <i className="ri-arrow-down-s-line absolute right-3 top-1/2 transform -translate-y-1/2 text-[#1a4670] pointer-events-none"></i>
@@ -342,6 +340,7 @@ export default function ContactSection() {
             initial={{ opacity: 0, x: 60 }}
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ duration: 1, delay: 1 }}
+            viewport={{once:true}}
             className="space-y-6"
           >
             {/* Contact Cards */}
@@ -357,12 +356,13 @@ export default function ContactSection() {
                     backgroundColor: "rgba(34, 90, 150, 0.05)",
                     boxShadow: "0 20px 40px rgba(34, 90, 150, 0.15)",
                   }}
+                  viewport={{once:true}}
                   className="bg-white/80 backdrop-blur-sm border border-[#e5e5e5] hover:border-[#225a96]/30 rounded-2xl p-6 transition-all duration-500 group cursor-pointer"
                 >
                   <div className="flex items-start gap-4">
                     <motion.div 
                       className="w-12 h-12 bg-gradient-to-br from-[#d02b37] to-[#ff6b7a] rounded-xl flex items-center justify-center group-hover:scale-110 transition-transform duration-300"
-                      whileHover={{ rotate: 360 }}
+                      whileHover={{ rotate: 20 }}
                       transition={{ duration: 0.6 }}
                     >
                       <i className={`${info.icon} text-white text-lg`}></i>
@@ -387,6 +387,7 @@ export default function ContactSection() {
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 1.6 }}
+              viewport={{once:true}}
               className="bg-white/80 backdrop-blur-sm border border-[#e5e5e5] hover:border-[#225a96]/30 rounded-2xl overflow-hidden transition-all duration-500"
             >
               <div className="p-6 border-b border-[#e5e5e5]">
@@ -397,7 +398,7 @@ export default function ContactSection() {
               </div>
               <div className="h-48">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343008!2d-74.00425878459418!3d40.74844097932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259bf5c1654f3%3A0xc80f9cfce5383d5d!2sNew%20York%2C%20NY%2010001%2C%20USA!5e0!3m2!1sen!2s!4v1635959542834!5m2!1sen!2s"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3710.5594661767873!2d39.1609921!3d21.564074299999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15c3d00cc0fed0c1%3A0x3190489e94663e92!2z2YXYs9is2K8g2KfZhNiq2YjYrdmK2K8!5e0!3m2!1sen!2sae!4v1760101201325!5m2!1sen!2sae"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}
@@ -410,7 +411,7 @@ export default function ContactSection() {
             </motion.div>
 
             {/* Action Buttons */}
-            <motion.div
+            {/* <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 1.8 }}
@@ -441,7 +442,7 @@ export default function ContactSection() {
                 <i className="ri-calendar-line"></i>
                 Schedule Visit
               </motion.button>
-            </motion.div>
+            </motion.div> */}
           </motion.div>
         </div>
       </div>
