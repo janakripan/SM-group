@@ -27,17 +27,17 @@ const SplashScreen: React.FC<SplashScreenProps> = ({ onFinish }) => {
   }, [onFinish]);
 
   // 🌈 Dynamic background animation
-  const backgroundVariants = {
+   const backgroundVariants = {
     initial: {
       background:
-        "radial-gradient(circle at 20% 50%, #1e293b 0%, #0f172a 25%, #7c2d12 50%, #dc2626 75%, #f97316 100%)",
+        "radial-gradient(circle at 20% 50%, #1e3a8a 0%, #1e40af 25%, #dc2626 50%, #ef4444 75%, #ffffff 100%)",
     },
     animate: {
       background: [
-        "radial-gradient(circle at 20% 50%, #1e293b 0%, #0f172a 25%, #7c2d12 50%, #dc2626 75%, #f97316 100%)",
-        "radial-gradient(circle at 80% 20%, #312e81 0%, #1e1b4b 25%, #991b1b 50%, #dc2626 75%, #ea580c 100%)",
-        "radial-gradient(circle at 50% 80%, #374151 0%, #1f2937 25%, #7f1d1d 50%, #ef4444 75%, #f59e0b 100%)",
-        "radial-gradient(circle at 70% 30%, #1e293b 0%, #0f172a 25%, #7c2d12 50%, #dc2626 75%, #f97316 100%)",
+        "radial-gradient(circle at 20% 50%, #1e3a8a 0%, #1e40af 25%, #dc2626 50%, #ef4444 75%, #ffffff 100%)",
+        "radial-gradient(circle at 80% 20%, #1d4ed8 0%, #2563eb 25%, #b91c1c 50%, #dc2626 75%, #f3f4f6 100%)",
+        "radial-gradient(circle at 50% 80%, #1e40af 0%, #3b82f6 25%, #991b1b 50%, #ef4444 75%, #e5e7eb 100%)",
+        "radial-gradient(circle at 70% 30%, #1e3a8a 0%, #1e40af 25%, #dc2626 50%, #ef4444 75%, #ffffff 100%)",
       ],
       transition: {
         duration: 8,
@@ -53,7 +53,6 @@ const SplashScreen: React.FC<SplashScreenProps> = ({ onFinish }) => {
       },
     },
   };
-
   // Container animation
   const containerVariants = {
     initial: { opacity: 0, scale: 0.3, rotateY: 180 },
@@ -158,7 +157,7 @@ const SplashScreen: React.FC<SplashScreenProps> = ({ onFinish }) => {
               variants={logoContainerVariants}
             >
               <motion.img
-                src={logoUrl}
+                src="/public/favicon.png"
                 alt="HEXA Logo"
                 className="w-32 h-32 object-contain"
                 variants={logoVariants}
