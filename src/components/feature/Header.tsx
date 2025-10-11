@@ -68,13 +68,13 @@ export default function Header() {
                 />
               </motion.div>
               <div className="text-white">
-                <div className="font-bold transition-all duration-500 text-xl bg-gradient-to-r from-white font-orbitron via-[#f5f5f5] to-[#e5e5e5] bg-clip-text text-transparent whitespace-nowrap" >
+                <div className="font-bold transition-all duration-500 text-2xl bg-gradient-to-r from-white font-orbitron via-[#f5f5f5] to-[#e5e5e5] bg-clip-text text-transparent whitespace-nowrap" >
                   PRIME EDGE
                 </div>
                 <motion.div 
-                  className="text-[10px] text-gray-400 -mt-0.5 font-medium tracking-tighter font-orbitron"
+                  className="text-[11px] text-gray-400 -mt-0.5 font-medium tracking-tighter font-open"
                 >
-                LINKING KNOWLEDGE <br /> TO PERFORMANCE
+                LINKING KNOWLEDGE  TO PERFORMANCE
                 </motion.div>
               </div>
             </motion.div>
