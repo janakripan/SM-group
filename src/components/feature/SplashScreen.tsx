@@ -15,7 +15,7 @@ const SplashScreen: React.FC<SplashScreenProps> = ({ onFinish }) => {
   useEffect(() => {
     const exitTimer = setTimeout(() => {
       setIsExiting(true);
-    }, 5000);
+    }, 5600);
 
     const finishTimer = setTimeout(() => {
       onFinish();
