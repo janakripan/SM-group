@@ -133,9 +133,9 @@ export default function ContactSection() {
             className="text-3xl md:text-5xl font-bold text-[#225a96] mb-6 leading-tight"
             style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
           >
-            Start Your Project
+            Ready to Experience
             <span className="block bg-gradient-to-r from-[#d02b37] to-[#ff6b7a] bg-clip-text text-transparent">
-              Today
+              Excellence
             </span>
           </motion.h2>
           
@@ -147,8 +147,7 @@ export default function ContactSection() {
             className="text-base md:text-lg text-[#1a4670] max-w-3xl mx-auto leading-relaxed"
             style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
           >
-            Ready to transform your workspace? Let's discuss your vision and create an environment 
-            that inspires success and productivity.
+            Whether you want to partner with us, explore franchise opportunities, or simply reach out — we'd love to hear from you. Our team is always ready to serve you with the same warmth and dedication you find in every Sadeeq Al Madeena outlet.
           </motion.p>
         </motion.div>
 
