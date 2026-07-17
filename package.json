@@ -5,8 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "prebuild": "node -e \"try { require('fs').chmodSync('node_modules/.bin/vite', 0o755) } catch(e) { console.log('Skipping chmod fix:', e.message) }\"",
-    "build": "npm run prebuild && vite build",
+    "build": "vite build",
     "lint": "eslint .",
     "preview": "vite preview"
   },
