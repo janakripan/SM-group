@@ -141,10 +141,9 @@ export default function CoreValuesSection() {
               key={value.title}
               custom={index}
               variants={cardVariants}
-              initial="hidden"
+              initial={["hidden", "rest"]}
               animate={isVisible ? "visible" : "hidden"}
               whileHover="hover"
-              initial="rest"
               className="bg-white/5 border border-white/10 rounded-[2rem] p-10 backdrop-blur-sm flex flex-col items-center text-center relative overflow-hidden cursor-pointer"
             >
               {/* Soft background glow orbs on hover */}

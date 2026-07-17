@@ -160,6 +160,8 @@ export default function PortfolioSection() {
                   <img
                     src={active.image}
                     alt={active.name}
+                    loading="lazy"
+                    decoding="async"
                     className="w-full h-full object-cover"
                   />
                   {/* Dark gradient overlay */}
@@ -242,7 +244,7 @@ export default function PortfolioSection() {
                   style={{ opacity: i === current ? 1 : 0.4 }}>
                   <div className="w-16 h-12 rounded-lg overflow-hidden border-2 transition-all duration-300"
                     style={{ borderColor: i === current ? b.accent : "transparent" }}>
-                    <img src={b.image} alt={b.name} className="w-full h-full object-cover" />
+                    <img src={b.image} alt={b.name} loading="lazy" decoding="async" className="w-full h-full object-cover" />
                   </div>
                 </button>
               ))}

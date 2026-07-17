@@ -78,8 +78,8 @@ export default function HeroSection() {
       {/* Animated Background Elements */}
       <div className="absolute inset-0">
         {/* Floating geometric shapes with reduced opacity */}
-        <div className="absolute top-16 right-16 w-64 h-64 bg-gradient-to-br from-[#d02b37]/8 to-[#225a96]/5 rounded-full blur-2xl animate-pulse" />
-        <div className="absolute bottom-32 left-16 w-48 h-48 bg-gradient-to-tr from-[#225a96]/10 to-[#0f2d47]/8 rounded-full blur-xl animate-float" />
+        <div className="absolute top-16 right-16 w-64 h-64 bg-gradient-to-br from-[#d02b37]/8 to-[#225a96]/5 rounded-full blur-2xl animate-pulse [will-change:opacity]" />
+        <div className="absolute bottom-32 left-16 w-48 h-48 bg-gradient-to-tr from-[#225a96]/10 to-[#0f2d47]/8 rounded-full blur-xl animate-float [will-change:transform]" />
         <div className="absolute top-1/3 left-1/3 w-32 h-32 bg-gradient-to-r from-[#d02b37]/5 to-[#1a4670]/8 rounded-full blur-lg" />
 
         {/* Interactive mouse follower */}
