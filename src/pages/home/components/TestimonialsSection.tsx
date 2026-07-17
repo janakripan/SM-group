@@ -66,7 +66,7 @@ export default function TestimonialsSection() {
       description: 'Happy customers'
     },
     {
-      value: '15+',
+      value: '40+',
       label: 'Years Experience',
       description: 'Industry expertise'
     },

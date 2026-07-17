@@ -18,7 +18,11 @@ export default function Header() {
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+      if ((window as any).lenis) {
+        (window as any).lenis.scrollTo(element);
+      } else {
+        element.scrollIntoView();
+      }
     }
     setIsMobileMenuOpen(false);
   };
@@ -26,10 +30,10 @@ export default function Header() {
   const navItems = [
     { name: 'Home', id: 'hero', icon: 'ri-home-line' },
     { name: 'About', id: 'about', icon: 'ri-information-line' },
-    { name: 'Products', id: 'products', icon: 'ri-shopping-bag-line' },
-    { name: 'Services', id: 'services', icon: 'ri-service-line' },
-    { name: 'gallery', id: 'gallery', icon: 'ri-gallery-line' },
-    
+    { name: 'Gallery', id: 'gallery', icon: 'ri-shopping-bag-line' },
+    { name: 'Core Values', id: 'core-values', icon: 'ri-star-line' },
+    { name: 'Our Team', id: 'team', icon: 'ri-team-line' },
+    { name: 'Portfolio', id: 'portfolio', icon: 'ri-gallery-line' },
   ];
 
   return (
@@ -54,29 +58,19 @@ export default function Header() {
               onClick={() => scrollToSection('hero')}
             >
               <motion.div
-                className="rounded-2xl backdrop-blur-md bg-white border border-white/40 shadow-lg hover:bg-white/40 hover:border-white/50 transition-all duration-500"
+                className="transition-all duration-500 flex items-center justify-center"
                 whileHover={{ 
                   boxShadow: "0 10px 25px rgba(255, 255, 255, 0.1), 0 0 20px rgba(255, 255, 255, 0.05)",
                 }}
               >
                 <motion.img
-                  src="/assets/logo.png"
-                  alt="Prime Edge Logo"
+                  src="/assets/Sm logo 1.png"
+                  alt="Logo"
                   className={`transition-all duration-500 object-cover ${isScrolled ? 'h-12' : 'h-14'} group-hover:brightness-125 filter drop-shadow-lg`}
                   whileHover={{ rotate: [0, -5, 5, 0] }}
                   transition={{ duration: 0.6 }}
                 />
               </motion.div>
-              <div className="text-white">
-                <div className="font-bold transition-all duration-500 text-2xl bg-gradient-to-r from-white font-orbitron via-[#f5f5f5] to-[#e5e5e5] bg-clip-text text-transparent whitespace-nowrap" >
-                  PRIME EDGE
-                </div>
-                <motion.div 
-                  className="text-[11px] text-gray-400 -mt-0.5 font-medium tracking-tighter font-open"
-                >
-                LINKING KNOWLEDGE  TO PERFORMANCE
-                </motion.div>
-              </div>
             </motion.div>
 
             {/* Desktop Navigation */}

@@ -1,9 +1,8 @@
 import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
 
-export default function ProductsSection() {
+export default function GallerySection() {
   const [isVisible, setIsVisible] = useState(false);
-  const [activeCategory, setActiveCategory] = useState("all");
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -15,7 +14,7 @@ export default function ProductsSection() {
       { threshold: 0.2 }
     );
 
-    const element = document.getElementById("products");
+    const element = document.getElementById("gallery");
     if (element) {
       observer.observe(element);
     }
@@ -30,17 +29,10 @@ export default function ProductsSection() {
   const handleDownload = () => {
     const link = document.createElement("a");
     link.href = "/portfolio.pdf";
-    link.download = "PrimeEdge-Portfolio.pdf";
+    link.download = "SadeeqAlMadeena-Portfolio.pdf";
     link.click();
   };
-  const categories = [
-    { id: "all", name: "All Products", icon: "ri-grid-line" },
-    { id: "hardware", name: "Hardware", icon: "ri-table-line" },
-    { id: "furniture", name: "Furniture", icon: "ri-armchair-line" },
-    { id: "doors", name: "Doors", icon: "ri-archive-line" },
-    { id: "handrail", name: "Handrail", icon: "ri-group-line" },
-    { id: "others", name: "Others", icon: "ri-group-line" },
-  ];
+
 
   const products = [
     {
@@ -140,14 +132,9 @@ export default function ProductsSection() {
     },
   ];
 
-  const filteredProducts =
-    activeCategory === "all"
-      ? products
-      : products.filter((product) => product.category === activeCategory);
-
   return (
     <section
-      id="products"
+      id="gallery"
       className="relative py-16 overflow-hidden bg-gradient-to-br from-[#225a96] via-[#1a4670] to-[#0f2d47]"
     >
       {/* Background Elements */}
@@ -188,7 +175,7 @@ export default function ProductsSection() {
               className="text-[#f5f5f5] font-semibold text-xs tracking-wider uppercase"
               style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
             >
-              Our Products
+               Gallery
             </span>
           </motion.div>
 
@@ -199,7 +186,7 @@ export default function ProductsSection() {
             className="text-2xl md:text-3xl font-bold text-white mb-4 leading-tight"
             style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
           >
-            Premium Collections
+            Our Gallery
             {/* <span className="block bg-gradient-to-r from-[#d02b37] to-[#ff6b7a] bg-clip-text text-transparent">
               Furniture Collection
             </span> */}
@@ -212,57 +199,17 @@ export default function ProductsSection() {
             className="text-sm md:text-base text-[#f5f5f5] max-w-2xl mx-auto leading-relaxed"
             style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
           >
-            Discover our curated selection of luxury office furniture designed
-            to elevate your workspace and inspire productivity.
+           A glimpse into our vibrant culture, achievements, and milestones.
           </motion.p>
         </motion.div>
 
-        {/* Category Filter */}
-        <motion.div
-          initial={{ opacity: 0, y: 40 }}
-          animate={isVisible ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.8, delay: 0.8 }}
-          className="flex flex-wrap justify-center gap-2 mb-10"
-        >
-          {categories.map((category, index) => (
-            <motion.button
-              key={category.id}
-              initial={{ opacity: 0, scale: 0.8 }}
-              animate={isVisible ? { opacity: 1, scale: 1 } : {}}
-              transition={{ duration: 0.6, delay: 1 + index * 0.1 }}
-              whileHover={{
-                scale: 1.05,
-                backgroundColor:
-                  activeCategory === category.id
-                    ? "rgba(208, 43, 55, 0.3)"
-                    : "rgba(34, 90, 150, 0.2)",
-                boxShadow: "0 10px 20px rgba(34, 90, 150, 0.3)",
-              }}
-              whileTap={{ scale: 0.95 }}
-              onClick={() => setActiveCategory(category.id)}
-              className={`px-4 py-2 rounded-lg font-medium transition-all duration-500 flex items-center space-x-2 backdrop-blur-sm border-2 ${
-                activeCategory === category.id
-                  ? "bg-gradient-to-r from-[#d02b37]/20 to-[#ff6b7a]/15 text-white border-[#d02b37]/50"
-                  : "bg-[#225a96]/10 text-[#f5f5f5] border-white/20 hover:text-white"
-              }`}
-              style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
-            >
-              <motion.i
-                className={`${category.icon} text-xs`}
-                whileHover={{ rotate: 360 }}
-                transition={{ duration: 0.6 }}
-              />
-              <span className="text-xs">{category.name}</span>
-            </motion.button>
-          ))}
-        </motion.div>
 
         {/* Products Grid */}
         <motion.div
           className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4"
           layout
         >
-          {filteredProducts.map((product, index) => (
+          {products.map((product, index) => (
             <motion.div
               key={product.id}
               initial={{ opacity: 0, y: 60 }}

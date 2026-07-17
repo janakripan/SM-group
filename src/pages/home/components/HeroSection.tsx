@@ -39,8 +39,8 @@ export default function HeroSection() {
 
   
 
-  const titleText = "Designing Tomorrow's";
-  const subtitleText = "Workspaces";
+  const titleText = "Your Neighbourhood.";
+  const subtitleText = "Our Network";
 
   return (
     <section id="hero" className="relative h-screen overflow-hidden">
@@ -48,7 +48,7 @@ export default function HeroSection() {
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `url('https://static.readdy.ai/image/0fb2ebc2a784c483d38d2e790da15b4e/61ac07a8c8f52b153769ed4979676e86.webp')`,
+          backgroundImage: `url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=2574')`,
           transform: `translateY(${scrollY * 0.5}px)`,
         }}
       />
@@ -210,9 +210,7 @@ export default function HeroSection() {
               className="text-base md:text-lg text-[#f5f5f5] mb-8 max-w-2xl leading-relaxed"
               style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
             >
-              Transform your workspace with our premium collection of luxury
-              office furniture. Where innovation meets elegance, and
-              productivity finds its perfect environment.
+              Connecting communities through trusted supermarkets and fresh experiences
             </motion.p>
 
             <motion.div
@@ -223,9 +221,13 @@ export default function HeroSection() {
             >
               <motion.button
                 onClick={() => {
-                  const element = document.getElementById("products");
+                  const element = document.getElementById("gallery");
                   if (element) {
-                    element.scrollIntoView({ behavior: "smooth" });
+                    if ((window as any).lenis) {
+                      (window as any).lenis.scrollTo(element);
+                    } else {
+                      element.scrollIntoView();
+                    }
                   }
                 }}
                 whileHover={{
@@ -257,23 +259,28 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 50 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 2.6 }}
-              className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-2xl"
+              className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6 max-w-4xl"
             >
               {[
                 {
-                  number: "500+",
-                  label: "Projects Completed",
-                  icon: "ri-building-line",
-                },
-                {
-                  number: "50+",
-                  label: "Premium Clients",
-                  icon: "ri-user-star-line",
-                },
-                {
-                  number: "15+",
-                  label: "Years Experience",
+                  number: "40+",
+                  label: "Years of Excellence Since 1983",
                   icon: "ri-time-line",
+                },
+                {
+                  number: "11",
+                  label: "Supermarkets Across UAE",
+                  icon: "ri-store-2-line",
+                },
+                {
+                  number: "16",
+                  label: "Grocery Stores Community Focused",
+                  icon: "ri-shopping-basket-line",
+                },
+                {
+                  number: "9",
+                  label: "Restaurants Dining Excellence",
+                  icon: "ri-restaurant-line",
                 },
               ].map((stat, index) => (
                 <motion.div
@@ -358,9 +365,9 @@ export default function HeroSection() {
         whileHover={{ opacity: 0.3, scale: 1.1, rotate: 10 }}
       >
         <img
-          alt="Prime Edge Logo"
+          alt="Logo"
           className="w-24 h-24 filter grayscale opacity-20"
-          src="https://static.readdy.ai/image/0fb2ebc2a784c483d38d2e790da15b4e/7d0800ddf0a53dc8c09418d60a71af4e.png"
+          src="/assets/Sm logo 1.png"
         />
       </motion.div>
 

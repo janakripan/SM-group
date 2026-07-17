@@ -97,7 +97,7 @@ export default function PortfolioSection() {
 
   return (
     <section
-      id="gallery"
+      id="portfolio"
       className="relative py-16 bg-gradient-to-b from-gray-900 via-slate-800 to-gray-900 overflow-hidden"
     >
       {/* Background Decorative Elements */}
@@ -124,7 +124,7 @@ export default function PortfolioSection() {
             className="inline-flex items-center gap-2 bg-gradient-to-r from-red-600/20 to-red-700/20 backdrop-blur-sm border border-red-400/30 rounded-full px-4 py-2 mb-4"
           >
             <i className="ri-gallery-line text-red-400"></i>
-            <span className="text-red-300 font-medium text-sm"> Gallery</span>
+            <span className="text-red-300 font-medium text-sm"> Portfolio</span>
           </motion.div>
 
           <motion.h2

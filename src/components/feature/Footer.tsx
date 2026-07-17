@@ -32,16 +32,20 @@ export default function Footer() {
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
+      if ((window as any).lenis) {
+        (window as any).lenis.scrollTo(element);
+      } else {
+        element.scrollIntoView();
+      }
     }
   };
 
   const quickLinks = [
     { name: "Home", id: "hero" },
     { name: "About", id: "about" },
-    { name: "Products", id: "products" },
-    { name: "Services", id: "services" },
-    { name: "Gallery", id: "gallery" },
+    { name: "Core Values", id: "core-values" },
+    { name: "Our Team", id: "team" },
+    { name: "Portfolio", id: "portfolio" },
     { name: "Contact", id: "contact" },
   ];
 
@@ -107,8 +111,8 @@ export default function Footer() {
                 onClick={() => scrollToSection("hero")}
               >
                 <motion.img
-                  src="https://static.readdy.ai/image/0fb2ebc2a784c483d38d2e790da15b4e/7d0800ddf0a53dc8c09418d60a71af4e.png"
-                  alt="Prime Edge Logo"
+                  src="/assets/Sm logo 1.png"
+                  alt="Logo"
                   className="h-12 group-hover:brightness-125 filter drop-shadow-lg transition-all duration-300"
                   whileHover={{ rotate: [0, -5, 5, 0] }}
                   transition={{ duration: 0.6 }}
@@ -120,15 +124,7 @@ export default function Footer() {
                       fontFamily: "system-ui, -apple-system, sans-serif",
                     }}
                   >
-                    PRIME EDGE
-                  </div>
-                  <div
-                    className="text-xs text-[#d02b37] -mt-1 font-medium tracking-wider"
-                    style={{
-                      fontFamily: "system-ui, -apple-system, sans-serif",
-                    }}
-                  >
-                    Office Solutions
+                    SADEEQ AL MADEENA
                   </div>
                 </div>
               </motion.div>
@@ -254,7 +250,7 @@ export default function Footer() {
                 className="text-2xl font-bold text-white mb-8"
                 style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
               >
-                Products
+                Gallery
               </motion.h3>
               <ul className="space-y-4">
                 {productCategories.map((category, index) => (
@@ -265,7 +261,7 @@ export default function Footer() {
                     transition={{ duration: 0.6, delay: 0.8 + index * 0.1 }}
                   >
                     <motion.button
-                      onClick={() => scrollToSection("products")}
+                      onClick={() => scrollToSection("gallery")}
                       className="text-[#f5f5f5] hover:text-[#d02b37] transition-colors duration-300 flex items-center space-x-3 group"
                       whileHover={{ x: 8 }}
                       style={{
@@ -384,7 +380,7 @@ export default function Footer() {
                 className="text-xl text-[#f5f5f5] mb-10 max-w-2xl mx-auto"
                 style={{ fontFamily: 'system-ui, -apple-system, sans-serif' }}
               >
-                Subscribe to our newsletter and be the first to know about new products, exclusive offers, and design inspiration.
+                Subscribe to our newsletter and be the first to know about new additions, exclusive offers, and design inspiration.
               </motion.p>
 
               <motion.div
@@ -431,7 +427,7 @@ export default function Footer() {
                 className="text-[#f5f5f5] text-center md:text-left"
                 style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}
               >
-                © 2025 Prime Edge Office Solutions. All rights reserved.
+                © 2025 Sadeeq Al Madeena. All rights reserved.
               </motion.p>
 
               <div className="flex items-center space-x-8">

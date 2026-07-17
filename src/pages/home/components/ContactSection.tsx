@@ -405,7 +405,7 @@ export default function ContactSection() {
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  title="Prime Edge Office Location"
+                  title="Office Location"
                 />
               </div>
             </motion.div>
